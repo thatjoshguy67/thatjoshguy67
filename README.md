@@ -6,35 +6,25 @@ I’m a UK-based tech journalist and UI/UX designer, also known as **That Josh G
 
 ## What I’m building
 
-<div align="center">
+<a href="https://github.com/thatjoshguy67/twidget"><img align="left" width="88" src="assets/twidget.png" alt="Twidget icon"></a>
 
-<a href="https://github.com/thatjoshguy67/twidget"><img src="https://raw.githubusercontent.com/thatjoshguy67/twidget/main/img/twidget-icon.png" width="88" height="88" alt="Twidget icon"></a>
-
-### Twidget
-
+**Twidget**<br>
 Track your X followers from your home screen and see which posts took off in a One UI dashboard.
-
-<a href="https://github.com/thatjoshguy67/twidget">
-  <img src="https://raw.githubusercontent.com/thatjoshguy67/twidget/main/img/screenshot-3.jpg" width="21%" alt="Twidget analytics dashboard">
-  <img src="https://raw.githubusercontent.com/thatjoshguy67/twidget/main/img/screenshot-1.jpg" width="21%" alt="Follower widgets on the home screen">
-  <img src="https://raw.githubusercontent.com/thatjoshguy67/twidget/main/img/screenshot-2.jpg" width="21%" alt="Twidget lock screen widgets">
-</a>
 
 [Download Twidget](https://github.com/thatjoshguy67/twidget/releases/latest) · [Source code](https://github.com/thatjoshguy67/twidget)
 
-<br>
+<br clear="left">
 
-<a href="https://github.com/thatjoshguy67/blur-widget-demo"><img width="88" height="88" src="assets/blur.png" alt="Widget Blur Demo icon"></a>
+<a href="https://github.com/thatjoshguy67/blur-widget-demo"><img align="left" width="88" src="assets/blur.png" alt="Widget Blur Demo icon"></a>
 
-### Widget Blur Demo
-
+**Widget Blur Demo**<br>
 Experiment with tint and opacity while One UI Home blurs the wallpaper behind your widget.
-
-<a href="https://github.com/thatjoshguy67/blur-widget-demo"><img src="assets/blur-preview.png" width="600" alt="Illustration of three white tint presets. Glass at 15%, Light at 40% and Medium at 70%."></a>
 
 [Try the demo](https://github.com/thatjoshguy67/blur-widget-demo/releases/latest) · [Source code](https://github.com/thatjoshguy67/blur-widget-demo) · [Blur integration guide](https://github.com/thatjoshguy67/blur-widget-demo/wiki/One-UI-Blur-Integration) · [Lock screen docs](https://github.com/thatjoshguy67/blur-widget-demo/wiki/Lock-Screen-Widgets)
 
-<br>
+<br clear="left">
+
+<div align="center">
 
 <p align="center">
 <a href="https://github.com/thatjoshguy67/OneUISansFlex"><picture>
