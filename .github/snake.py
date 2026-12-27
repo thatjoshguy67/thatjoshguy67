@@ -3,7 +3,9 @@ from collections import deque
 import json
 import sys
 
-from PIL import Image, ImageDraw
+from datetime import date
+
+from PIL import Image, ImageDraw, ImageFont
 
 weeks = json.load(sys.stdin)["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
 levels = ["NONE", "FIRST_QUARTILE", "SECOND_QUARTILE", "THIRD_QUARTILE", "FOURTH_QUARTILE"]
@@ -42,26 +44,57 @@ def chase():
         yield list(body)
 
 
-pitch = 20
-board = Image.new("P", (pitch * len(weeks) + 20, 160))
-board.putpalette(bytes.fromhex("0d1526 20304a 244d94 306ee4 599fff 98daff 377cff 51aaff 75dfff a4faff ffffff"))
+pitch = 26
+width = 74 + pitch * len(weeks)
+font = ImageFont.load_default(size=23)
+history = cells.copy()
+route = list(chase())
 
 
-def tile(draw, pos, color, inset=2):
-    x, y = (10 + pitch * n for n in pos)
-    draw.rounded_rectangle((x+inset, y+inset, x+19-inset, y+19-inset), 5, fill=color)
+def tile(draw, pos, color):
+    x, y = pos
+    left, top = 66 + pitch*x, 40 + pitch*y
+    draw.rounded_rectangle((left, top, left+19, top+19), 4, fill=color)
 
 
-pen = ImageDraw.Draw(board)
-for pos, level in cells.items():
-    tile(pen, pos, level)
-frames = [board.copy()]
-for body in chase():
-    if body:
-        tile(pen, body[-1], 1)
-    frame = board.copy()
-    for i, pos in enumerate(reversed(body)):
-        tile(ImageDraw.Draw(frame), pos, 10-i, 1)
-    frames.append(frame)
-frames[0].save("assets/snake.gif", save_all=True, append_images=frames[1:],
-               duration=[1600] + [70] * (len(frames)-2) + [500], loop=0, optimize=False)
+def render(suffix, palette):
+    board = Image.new("P", (width, 272))
+    board.putpalette(bytes.fromhex(palette))
+    pen = ImageDraw.Draw(board)
+
+    def label(x, y, text):
+        pen.text((x, y), text, fill=11, font=font)
+
+    last_month = None
+    for x, week in enumerate(weeks):
+        month = date.fromisoformat(week["contributionDays"][0]["date"]).strftime("%b")
+        if month != last_month and x < len(weeks)-1:
+            if x == 0 and len(weeks) > 2 and week["contributionDays"][0]["date"][8:] > "20":
+                continue
+            label(66 + x*pitch, 4, month)
+            last_month = month
+    for y, name in [(1, "Mon"), (3, "Wed"), (5, "Fri")]:
+        label(0, 36 + y*pitch, name)
+    for pos, level in history.items():
+        tile(pen, pos, level + 1)
+    label(width-264, 233, "Less")
+    for index in range(5):
+        left = width-201 + index*pitch
+        pen.rounded_rectangle((left, 237, left+19, 256), 4, fill=index+1)
+    label(width-65, 233, "More")
+    base = f"assets/snake{suffix}"
+    board.save(base + ".png")
+    frames = [board.copy()]
+    for body in route:
+        if body:
+            tile(pen, body[-1], 1)
+        frame = board.copy()
+        for i, pos in enumerate(reversed(body)):
+            tile(ImageDraw.Draw(frame), pos, 10-i)
+        frames.append(frame)
+    frames[0].save(base + ".gif", save_all=True, append_images=frames[1:],
+                   duration=[1800] + [80] * (len(frames)-2) + [500], loop=0, optimize=False)
+
+
+render("", "ffffff eff2f5 aceebb 4ac26b 2da44e 116329 45c76c 239843 167137 104728 15251a 24292f")
+render("-dark", "0d1117 21262d 033a16 196c2e 2ea043 56d364 239641 47c958 73e684 a2f9ac f0fff4 e6edf3")
