@@ -1,53 +1,45 @@
-# Hey, I’m Josh Skinner 👋
+<div align="center">
 
-I’m a UK-based tech journalist and UI/UX designer, also known as **That Josh Guy**. I cover Samsung and Android for SammyGuru and contribute to Android Authority and SamMobile.
+<a href="https://thatjoshguy.me"><img src="assets/gallery/hero.png" width="100%" alt="That Josh Guy"></a>
+
+## Hey, I’m Josh Skinner 👋
+
+I’m a UK-based tech journalist and UI/UX designer. I write about Samsung and Android for **SammyGuru**, **Android Authority** and **SamMobile**.
+
+I spend the rest of my time trying to make widgets look like they came with the phone.
 
 [Website](https://thatjoshguy.me) · [@thatjoshguy on X](https://x.com/thatjoshguy) · [Email](mailto:email@thatjoshguy.me)
 
-## What I’m building
-
-<a href="https://github.com/thatjoshguy67/twidget"><img align="left" width="88" src="assets/twidget.png" alt="Twidget icon"></a>
-
-### Twidget
-Track your X followers from your home screen and see which posts took off in a One UI dashboard.
-
-[Download Twidget](https://github.com/thatjoshguy67/twidget/releases/latest) · [Source code](https://github.com/thatjoshguy67/twidget)
-
-<a href="https://github.com/thatjoshguy67/blur-widget-demo"><img align="left" width="88" src="assets/blur.png" alt="Widget Blur Demo icon"></a>
-### Widget Blur Demo
-Experiment with tint and opacity while One UI Home blurs the wallpaper behind your widget.
-
-[Try the demo](https://github.com/thatjoshguy67/blur-widget-demo/releases/latest) · [Source code](https://github.com/thatjoshguy67/blur-widget-demo) · [Blur integration guide](https://github.com/thatjoshguy67/blur-widget-demo/wiki/One-UI-Blur-Integration) · [Lock screen docs](https://github.com/thatjoshguy67/blur-widget-demo/wiki/Lock-Screen-Widgets)
-
-<br clear="left">
-
-<div align="center">
-
-<p align="center">
-<a href="https://github.com/thatjoshguy67/OneUISansFlex"><picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/flex-dark.png">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/flex.png">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/flex-dark.webp">
-  <img src="assets/flex.webp" width="432" alt="One UI Sans Flex cycling through different weights, widths and slants">
-</picture></a>
-</p>
-
-My unofficial six-axis version of One UI Sans. Try it on a clock, a notification or your own text.
-
-[One UI Sans Flex](https://github.com/thatjoshguy67/OneUISansFlex) · [Download the offline playground](https://github.com/thatjoshguy67/OneUISansFlex/raw/HEAD/One%20UI%20Sans%20Flex.html)
-
-### One UI Icons
-
-<p align="center">
-<a href="https://github.com/thatjoshguy67/oneui-icons"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/icons-dark.png">
-  <img src="assets/icons.png" width="548" alt="Twenty One UI icons including Galaxy Buds, a camera, a gamepad, a ring and Ballie">
-</picture></a>
-</p>
-
-Bring One UI to the web with [React components](https://github.com/thatjoshguy67/oneui-icons) or [browse the SVG collection](https://github.com/thatjoshguy67/oneui-icons/tree/HEAD/SVG).
-
 </div>
+
+## Projects
+
+<a href="https://github.com/thatjoshguy67/twidget"><img align="left" src="assets/projects/tw.png" width="68" alt="Twidget icon"></a>**Twidget**<br>
+X follower widgets and post analytics for Android.<br>
+[Google Play](https://play.google.com/store/apps/details?id=com.tjg.twidget) · [Download](https://github.com/thatjoshguy67/twidget/releases/latest) · [Source](https://github.com/thatjoshguy67/twidget)
+
+<p align="center">
+<a href="https://github.com/thatjoshguy67/twidget"><img width="21%" src="assets/projects/screen0.webp" alt="Follower growth"><img width="39%" src="assets/projects/screen1.webp" alt="Twidget on an unfolded Galaxy"><img width="21%" src="assets/projects/screen2.webp" alt="Post analytics"></a>
+</p>
+
+<a href="https://github.com/thatjoshguy67/blur-widget-demo"><img align="left" src="assets/projects/blur.png" width="68" alt="Widget Blur Demo icon"></a>**Widget Blur Demo**<br>
+Try different tints on One UI’s blurred widgets.<br>
+[Download](https://github.com/thatjoshguy67/blur-widget-demo/releases/latest) · [Source](https://github.com/thatjoshguy67/blur-widget-demo) · [Blur guide](https://github.com/thatjoshguy67/blur-widget-demo/wiki/One-UI-Blur-Integration) · [Lock screen](https://github.com/thatjoshguy67/blur-widget-demo/wiki/Lock-Screen-Widgets)
+
+<a href="https://github.com/thatjoshguy67/OneUISansFlex"><img align="left" src="assets/projects/flex.png" width="68" alt="One UI Sans Flex icon"></a>**One UI Sans Flex**<br>
+An unofficial six-axis version of One UI Sans.<br>
+[Playground](https://github.com/thatjoshguy67/OneUISansFlex/raw/HEAD/One%20UI%20Sans%20Flex.html) · [Font files](https://github.com/thatjoshguy67/OneUISansFlex/tree/HEAD/fonts) · [Source](https://github.com/thatjoshguy67/OneUISansFlex)
+
+<a href="https://github.com/thatjoshguy67/oneui-icons"><img align="left" src="assets/projects/stack.png" width="68" alt="One UI Icons icon"></a>**One UI Icons**<br>
+One UI icons for the web, available as React components and SVGs.<br>
+[Browse icons](https://github.com/thatjoshguy67/oneui-icons/tree/HEAD/SVG) · [React library](https://github.com/thatjoshguy67/oneui-icons)
+
+<p align="center">
+<a href="https://github.com/thatjoshguy67/oneui-icons/tree/HEAD/SVG"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/icons-dark.png">
+  <img src="assets/icons.png" width="548" alt="Twenty One UI device icons">
+</picture></a>
+</p>
 
 ## On GitHub
 
