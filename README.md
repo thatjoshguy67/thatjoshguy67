@@ -8,16 +8,13 @@ I’m a UK-based tech journalist and UI/UX designer, also known as **That Josh G
 
 <a href="https://github.com/thatjoshguy67/twidget"><img align="left" width="88" src="assets/twidget.png" alt="Twidget icon"></a>
 
-**Twidget**<br>
+### Twidget
 Track your X followers from your home screen and see which posts took off in a One UI dashboard.
 
 [Download Twidget](https://github.com/thatjoshguy67/twidget/releases/latest) · [Source code](https://github.com/thatjoshguy67/twidget)
 
-<br clear="left">
-
 <a href="https://github.com/thatjoshguy67/blur-widget-demo"><img align="left" width="88" src="assets/blur.png" alt="Widget Blur Demo icon"></a>
-
-**Widget Blur Demo**<br>
+### Widget Blur Demo
 Experiment with tint and opacity while One UI Home blurs the wallpaper behind your widget.
 
 [Try the demo](https://github.com/thatjoshguy67/blur-widget-demo/releases/latest) · [Source code](https://github.com/thatjoshguy67/blur-widget-demo) · [Blur integration guide](https://github.com/thatjoshguy67/blur-widget-demo/wiki/One-UI-Blur-Integration) · [Lock screen docs](https://github.com/thatjoshguy67/blur-widget-demo/wiki/Lock-Screen-Widgets)
